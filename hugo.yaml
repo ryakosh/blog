@@ -1,0 +1,29 @@
+baseURL: https://example.org/
+title: "ryakosh's blog"
+theme: ["PaperMod"]
+enableRobotsTXT: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+minify:
+  minifyOutput: true
+
+pagination:
+  pagerSize: 5
+
+menu:
+  main:
+    - name: Tags
+      url: tags/
+    - name: Search
+      url: search/
+
+params:
+  description: By creating this blog I intend to remind myself of what I learnt and did, maybe I’ll be able to help you too!.
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  hideFooter: true
