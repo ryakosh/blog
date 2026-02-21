@@ -1,4 +1,4 @@
-baseURL: https://example.org/
+baseURL: http://ryakosh.ir/
 title: "ryakosh's blog"
 theme: ["PaperMod"]
 enableRobotsTXT: true
@@ -23,6 +23,7 @@ menu:
       url: search/
 
 params:
+  Author: ryakosh
   description: By creating this blog I intend to remind myself of what I learnt and did, maybe I’ll be able to help you too!.
   ShowCodeCopyButtons: true
   ShowToc: true
